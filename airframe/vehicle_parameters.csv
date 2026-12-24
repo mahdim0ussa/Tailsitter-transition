@@ -1,0 +1,10 @@
+parameter,value,unit,description
+m,1.2,kg,total flight mass
+b,1.065,m,wingspan
+S,0.40,m^2,wing area (full)
+c_bar,0.376,m,mean aerodynamic chord (S/b)
+AR,2.8,-,aspect ratio (b^2/S)
+Ixx,0.362,kg*m^2,moment of inertia about x (normal to the wing)
+Iyy,0.148,kg*m^2,moment of inertia about y (spanwise)
+Izz,0.221,kg*m^2,moment of inertia about z (along the fuselage)
+K_T,8.2e-6,N*s^2/rad^2,propeller thrust coefficient (estimated from hover throttle and battery voltage)
