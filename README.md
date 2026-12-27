@@ -2,8 +2,8 @@
 
 Flight data, parameters, CFD results and plotting scripts for the paper:
 
-> **Design, Additive Manufacturing, and Flight Testing of a Low-Cost Dual-Motor
-> Tailsitter UAV: Lessons from Two Transition Flights**
+> **Development and Flight-Log Analysis of a 3D-Printed Dual-Motor Tailsitter UAV:
+> Thrust Margin and Elevon Authority in the Hover-to-Cruise Transition**
 >
 > Mahdi Moussa, Hussein Mazeh, Hussein Kassem, Jihad Sahili
 >
